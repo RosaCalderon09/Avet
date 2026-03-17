@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="description"
+        content="Comunidad Animal Vet: blog de cuidado animal, galería de mascotas, historias y próximos eventos de adopción y bienestar animal." />
+    <title>Animal Vet – Comunidad</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="floating-paws" id="floatingPaws"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><span class="logo-icon">🐾</span><span class="logo-text">Animal<span
+                        class="logo-accent">Vet</span></span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+                <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+                <li><a href="comunidad.html" class="nav-link">Comunidad</a></li>
+                <li><a href="testimonios.html" class="nav-link">Testimonios</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                <li><a href="#" class="btn btn-nav" data-open-modal><i data-lucide="calendar"></i> Reservar Cita</a>
+                </li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+        <div class="page-hero-bg">
+            <div class="page-hero-shape page-hero-shape-1"></div>
+            <div class="page-hero-shape page-hero-shape-2"></div>
+        </div>
+        <div class="container page-hero-content">
+            <div class="page-hero-icon"><i data-lucide="users"></i></div>
+            <h1>Nuestra <span class="gradient-text">Comunidad</span></h1>
+            <p>Consejos veterinarios, historias de mascotas, eventos de adopción y todo lo que necesitas saber para
+                cuidar a tu compañero de vida.</p>
+            <div class="page-breadcrumb"><a href="index.html">Inicio</a><i
+                    data-lucide="chevron-right"></i><span>Comunidad</span></div>
+        </div>
+    </div>
+
+    <!-- BLOG -->
+    <section style="background:var(--white)">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i data-lucide="book-open"></i> Blog</span>
+                <h2 class="section-title">Consejos de <span class="gradient-text">nuestros veterinarios</span></h2>
+                <p class="section-subtitle">Artículos escritos por nuestro equipo médico para que tomes las mejores
+                    decisiones para tu mascota.</p>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card reveal">
+                    <div class="blog-card-img" style="background:linear-gradient(135deg,#E3F2FD,#BBDEFB)">🐶</div>
+                    <div class="blog-card-body">
+                        <span class="blog-category" style="background:rgba(30,136,229,.1);color:var(--blue)"><i
+                                data-lucide="dog"></i> Perros</span>
+                        <h3>¿Con qué frecuencia debe bañarse tu perro?</h3>
+                        <p>La frecuencia del baño depende de la raza, el tipo de pelaje y el estilo de vida. Descubre
+                            qué recomienda la ciencia.</p>
+                        <div class="blog-meta"><span><i data-lucide="calendar"></i> 10 Mar 2026</span><span><i
+                                    data-lucide="clock"></i> 4 min</span></div>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-card-img" style="background:linear-gradient(135deg,#FFF8E1,#FFECB3)">🐱</div>
+                    <div class="blog-card-body">
+                        <span class="blog-category" style="background:rgba(249,168,37,.1);color:#F9A825"><i
+                                data-lucide="cat"></i> Gatos</span>
+                        <h3>Señales de que tu gato está estresado</h3>
+                        <p>El estrés felino puede manifestarse de formas sutiles. Aprende a reconocer las señales de
+                            alerta a tiempo.</p>
+                        <div class="blog-meta"><span><i data-lucide="calendar"></i> 5 Mar 2026</span><span><i
+                                    data-lucide="clock"></i> 6 min</span></div>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-card-img" style="background:linear-gradient(135deg,#E8F5E9,#C8E6C9)">💊</div>
+                    <div class="blog-card-body">
+                        <span class="blog-category" style="background:rgba(111,207,151,.15);color:var(--green-dark)"><i
+                                data-lucide="shield"></i> Salud</span>
+                        <h3>Desparasitación: cuándo y cómo hacerlo correctamente</h3>
+                        <p>Un calendario de desparasitación bien llevado protege a tu mascota y a toda tu familia. Todo
+                            lo que necesitas saber.</p>
+                        <div class="blog-meta"><span><i data-lucide="calendar"></i> 28 Feb 2026</span><span><i
+                                    data-lucide="clock"></i> 5 min</span></div>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-card-img" style="background:linear-gradient(135deg,#F3E5F5,#E1BEE7)">🥗</div>
+                    <div class="blog-card-body">
+                        <span class="blog-category" style="background:rgba(156,39,176,.1);color:#9C27B0"><i
+                                data-lucide="apple"></i> Nutrición</span>
+                        <h3>Alimentos prohibidos para perros y gatos</h3>
+                        <p>Algunos alimentos que parecen inofensivos pueden ser peligrosos para tus mascotas. Conoce la
+                            lista completa.</p>
+                        <div class="blog-meta"><span><i data-lucide="calendar"></i> 20 Feb 2026</span><span><i
+                                    data-lucide="clock"></i> 7 min</span></div>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-card-img" style="background:linear-gradient(135deg,#FBE9E7,#FFCCBC)">🦷</div>
+                    <div class="blog-card-body">
+                        <span class="blog-category" style="background:rgba(255,112,67,.1);color:var(--orange)"><i
+                                data-lucide="smile"></i> Dental</span>
+                        <h3>Cómo cepillar los dientes de tu mascota paso a paso</h3>
+                        <p>La higiene dental previene enfermedades cardíacas y renales. Con esta guía lo lograrás sin
+                            estrés.</p>
+                        <div class="blog-meta"><span><i data-lucide="calendar"></i> 15 Feb 2026</span><span><i
+                                    data-lucide="clock"></i> 5 min</span></div>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-card-img" style="background:linear-gradient(135deg,#E0F2F1,#B2DFDB)">🐾</div>
+                    <div class="blog-card-body">
+                        <span class="blog-category" style="background:rgba(0,137,123,.1);color:#00897B"><i
+                                data-lucide="activity"></i> General</span>
+                        <h3>Beneficios del ejercicio diario para tu perro</h3>
+                        <p>El ejercicio regular es fundamental para la salud física y mental de los perros. ¿Cuánto
+                            necesita tu raza?</p>
+                        <div class="blog-meta"><span><i data-lucide="calendar"></i> 8 Feb 2026</span><span><i
+                                    data-lucide="clock"></i> 4 min</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section style="background:var(--gray-50)">
+        <div class="container gallery-section">
+            <div class="section-header reveal">
+                <span class="section-tag"><i data-lucide="image"></i> Galería</span>
+                <h2 class="section-title">Las mascotas más <span class="gradient-text">adorables</span> de Animal Vet
+                </h2>
+                <p class="section-subtitle">Nuestros pequeños pacientes favoritos. ¿Quieres que tu mascota aparezca
+                    aquí? ¡Tráela a su próxima consulta!</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal"><img src="gallery/pexels-ahmedhamed20-7008099.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-ali-dashti-506667798-23692686.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-arina-krasnikova-7726102.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-bethany-ferr-5482778.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-dons-min-2153756611-36401960.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-fox-58267-18269052.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-gustavo-fring-6816836.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-gustavo-fring-6816863.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-katia-miasoed-624959709-28623953.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-mikhail-nilov-7470633.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-mikhail-nilov-7474567.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-pranidchakan-boonrom-101111-1350591.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-tahir-33998172.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-tima-miroshnichenko-6131568.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-tima-miroshnichenko-6235107.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-tima-miroshnichenko-6235111.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-tima-miroshnichenko-6235240.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+                <div class="gallery-item reveal"><img src="gallery/pexels-tima-miroshnichenko-6235244.jpg" alt="Mascota en Animal Vet" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section style="background:var(--white)">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i data-lucide="calendar"></i> Eventos</span>
+                <h2 class="section-title">Próximos eventos <span class="gradient-text">de bienestar animal</span></h2>
+                <p class="section-subtitle">Participa en nuestras ferias de adopción, jornadas de vacunación gratuita y
+                    talleres educativos.</p>
+            </div>
+            <div class="events-full-list">
+                <div class="event-full-card reveal">
+                    <div class="event-date-box">
+                        <div class="event-day">22</div>
+                        <div class="event-month">MAR</div>
+                    </div>
+                    <div class="event-info">
+                        <h4>Feria de Adopción Animal</h4>
+                        <p>Encuentra a tu compañero perfecto. Más de 50 mascotas en busca de un hogar amoroso.</p>
+                        <div class="event-meta"><i data-lucide="map-pin"></i> Parque Central &nbsp;|&nbsp; <i
+                                data-lucide="clock"></i> 10:00 – 14:00</div>
+                    </div>
+                </div>
+                <div class="event-full-card reveal">
+                    <div class="event-date-box">
+                        <div class="event-day">05</div>
+                        <div class="event-month">ABR</div>
+                    </div>
+                    <div class="event-info">
+                        <h4>Jornada de Vacunación Gratuita</h4>
+                        <p>Vaccuna a tu mascota sin costo en la jornada anual de salud preventiva de Animal Vet.</p>
+                        <div class="event-meta"><i data-lucide="map-pin"></i> Animal Vet (Clínica) &nbsp;|&nbsp; <i
+                                data-lucide="clock"></i> 8:00 – 12:00</div>
+                    </div>
+                </div>
+                <div class="event-full-card reveal">
+                    <div class="event-date-box">
+                        <div class="event-day">18</div>
+                        <div class="event-month">ABR</div>
+                    </div>
+                    <div class="event-info">
+                        <h4>Taller: Primeros Auxilios para Mascotas</h4>
+                        <p>Aprende técnicas de emergencia para atender a tu mascota en caso de accidente mientras llega
+                            la ayuda veterinaria.</p>
+                        <div class="event-meta"><i data-lucide="map-pin"></i> Animal Vet (Sala de capacitación)
+                            &nbsp;|&nbsp; <i data-lucide="clock"></i> 15:00 – 18:00</div>
+                    </div>
+                </div>
+                <div class="event-full-card reveal">
+                    <div class="event-date-box">
+                        <div class="event-day">03</div>
+                        <div class="event-month">MAY</div>
+                    </div>
+                    <div class="event-info">
+                        <h4>Día de la Mascota Feliz</h4>
+                        <p>Consultas, revisiones básicas y grooming express con descuento especial. Celebremos juntos el
+                            amor por los animales.</p>
+                        <div class="event-meta"><i data-lucide="map-pin"></i> Animal Vet (Todas las sucursales)
+                            &nbsp;|&nbsp; <i data-lucide="clock"></i> Todo el día</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner">
+        <div class="cta-bg-shapes">
+            <div class="cta-shape cta-shape-1"></div>
+            <div class="cta-shape cta-shape-2"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content reveal">
+                <div class="cta-icon"><i data-lucide="users"></i></div>
+                <h2>Sé parte de nuestra comunidad</h2>
+                <p>Síguenos en redes sociales, participa en eventos y recibe consejos veterinarios cada semana
+                    directamente en tu correo.</p>
+                <div class="cta-buttons"><a href="#" class="btn btn-white btn-large" data-open-modal><i
+                            data-lucide="calendar"></i> Reservar Cita</a><a href="contacto.html"
+                        class="btn btn-outline-white btn-large"><i data-lucide="mail"></i> Suscribirme</a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-waves"><svg viewBox="0 0 1200 70" preserveAspectRatio="none">
+                <path d="M0,0 C200,70 400,0 600,35 C800,70 1000,0 1200,35 L1200,0 Z" fill="#f8fafd" />
+            </svg></div>
+        <div class="footer-container">
+            <div>
+                <div class="footer-logo"><span class="logo-icon">🐾</span><span>Animal<span
+                            class="logo-accent">Vet</span></span></div>
+                <p class="footer-tagline">Cuidando cada cola, cada bigote y cada corazón con amor y profesionalismo
+                    desde 2014.</p>
+                <div class="footer-socials"><a href="#" class="social-btn"><i data-lucide="facebook"></i></a><a href="#"
+                        class="social-btn"><i data-lucide="instagram"></i></a><a href="#" class="social-btn"><i
+                            data-lucide="twitter"></i></a><a href="#" class="social-btn"><i
+                            data-lucide="youtube"></i></a></div>
+            </div>
+            <div class="footer-links">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a href="servicios.html"><i data-lucide="chevron-right"></i> Consulta Veterinaria</a></li>
+                    <li><a href="servicios.html"><i data-lucide="chevron-right"></i> Vacunación</a></li>
+                    <li><a href="servicios.html"><i data-lucide="chevron-right"></i> Cirugía</a></li>
+                    <li><a href="servicios.html"><i data-lucide="chevron-right"></i> 🚨 Emergencias 24/7</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Clínica</h4>
+                <ul>
+                    <li><a href="nosotros.html"><i data-lucide="chevron-right"></i> Quiénes somos</a></li>
+                    <li><a href="comunidad.html"><i data-lucide="chevron-right"></i> Comunidad</a></li>
+                    <li><a href="testimonios.html"><i data-lucide="chevron-right"></i> Testimonios</a></li>
+                    <li><a href="contacto.html"><i data-lucide="chevron-right"></i> Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contacto</h4>
+                <div class="footer-contact-item"><i data-lucide="map-pin"></i>
+                    <p>Av. Principal 1234, Col. Las Flores</p>
+                </div>
+                <div class="footer-contact-item"><i data-lucide="phone"></i><a href="tel:+15551234567">(555)
+                        123-4567</a></div>
+                <div class="footer-contact-item"><i data-lucide="mail"></i><a
+                        href="mailto:hola@animalvet.com">hola@animalvet.com</a></div><a href="#"
+                    class="btn btn-primary btn-full" style="margin-top:16px" data-open-modal><i
+                        data-lucide="calendar"></i> Reservar Cita</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Animal Vet. Todos los derechos reservados. Hecho con 💙 para las mascotas del mundo.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL + CHATBOT (shared) -->
+    <div class="modal-overlay" id="appointmentModal">
+        <div class="modal-box"><button class="modal-close" id="closeModal">×</button>
+            <div class="modal-header">
+                <div class="modal-header-icon"><i data-lucide="calendar"></i></div>
+                <h3>Reservar Cita</h3>
+                <p>Completa el formulario y te contactamos.</p>
+            </div>
+            <form class="appointment-form" id="appointmentForm">
+                <div class="form-row">
+                    <div class="form-group"><label>Tu nombre</label><input type="text" placeholder="Ej. María González"
+                            required /></div>
+                    <div class="form-group"><label>Teléfono</label><input type="tel" placeholder="Ej. 555-123-4567"
+                            required /></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>Mascota</label><input type="text" placeholder="Ej. Max" required />
+                    </div>
+                    <div class="form-group"><label>Tipo</label><select required>
+                            <option value="">Seleccionar...</option>
+                            <option>🐶 Perro</option>
+                            <option>🐱 Gato</option>
+                            <option>🐰 Conejo</option>
+                            <option>🦜 Ave</option>
+                        </select></div>
+                </div>
+                <div class="form-group"><label>Servicio</label><select required>
+                        <option value="">Seleccionar...</option>
+                        <option>Consulta veterinaria</option>
+                        <option>Vacunación</option>
+                        <option>Grooming</option>
+                        <option>Emergencia</option>
+                    </select></div>
+                <div class="form-row">
+                    <div class="form-group"><label>Fecha</label><input type="date" id="appointmentDate" required />
+                    </div>
+                    <div class="form-group"><label>Hora</label><select required>
+                            <option value="">Hora...</option>
+                            <option>8:00 AM</option>
+                            <option>9:00 AM</option>
+                            <option>2:00 PM</option>
+                            <option>4:00 PM</option>
+                        </select></div>
+                </div><button type="submit" class="btn btn-primary btn-full"><i data-lucide="check"></i> Confirmar
+                    Cita</button>
+            </form>
+        </div>
+    </div>
+    <div class="chatbot-wrapper" id="chatbotWrapper">
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-avatar"><i data-lucide="bot"></i></div>
+                <div class="chatbot-title"><strong>VetBot</strong><span>En línea</span></div><button
+                    class="chatbot-close-btn" id="chatbotClose">×</button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="chat-message bot-message">
+                    <div class="chat-bubble">¡Hola! 👋 ¿Alguna pregunta sobre nuestra comunidad o eventos? 🐾</div>
+                </div>
+                <div class="chat-quick-replies"><button class="quick-reply-btn" data-reply="horario"><i
+                            data-lucide="clock"></i> Horarios</button><button class="quick-reply-btn"
+                        data-reply="cita"><i data-lucide="calendar"></i> Cita</button><button class="quick-reply-btn"
+                        data-reply="precio"><i data-lucide="circle-dollar-sign"></i> Precios</button></div>
+            </div>
+            <div class="chatbot-input-area"><input type="text" id="chatbotInput"
+                    placeholder="Escribe tu pregunta..." /><button class="chatbot-send-btn" id="chatbotSend"><i
+                        data-lucide="send"></i></button></div>
+        </div><button class="chatbot-toggle" id="chatbotToggle" aria-label="Chatbot"><i
+                data-lucide="message-circle"></i><span class="chatbot-badge" id="chatbotBadge">1</span></button>
+    </div>
+    <button class="scroll-top-btn" id="scrollTopBtn"><i data-lucide="arrow-up"></i></button>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

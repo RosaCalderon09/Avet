@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="description"
+        content="Contáctanos en Animal Vet. Formulario de contacto, dirección, teléfono, correo, horarios de atención y preguntas frecuentes." />
+    <title>Animal Vet – Contacto</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="floating-paws" id="floatingPaws"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><span class="logo-icon">🐾</span><span class="logo-text">Animal<span
+                        class="logo-accent">Vet</span></span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+                <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+                <li><a href="comunidad.html" class="nav-link">Comunidad</a></li>
+                <li><a href="testimonios.html" class="nav-link">Testimonios</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                <li><a href="#" class="btn btn-nav" data-open-modal><i data-lucide="calendar"></i> Reservar Cita</a>
+                </li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+        <div class="page-hero-bg">
+            <div class="page-hero-shape page-hero-shape-1"></div>
+            <div class="page-hero-shape page-hero-shape-2"></div>
+        </div>
+        <div class="container page-hero-content">
+            <div class="page-hero-icon"><i data-lucide="phone"></i></div>
+            <h1>Estamos aquí para <span class="gradient-text">ayudarte</span></h1>
+            <p>Escríbenos, llámanos o visítanos. Nuestro equipo estará feliz de resolver todas tus dudas y orientarte
+                sobre el cuidado de tu mascota.</p>
+            <div class="page-breadcrumb"><a href="index.html">Inicio</a><i
+                    data-lucide="chevron-right"></i><span>Contacto</span></div>
+        </div>
+    </div>
+
+    <!-- CONTACT LAYOUT -->
+    <section style="background:var(--white)">
+        <div class="container">
+            <div class="contact-layout">
+
+                <!-- Info column -->
+                <div class="contact-info-col">
+                    <div class="contact-card reveal">
+                        <div class="contact-card-icon"
+                            style="background:linear-gradient(135deg,rgba(30,136,229,.12),rgba(30,136,229,.05))"><i
+                                data-lucide="map-pin" style="color:var(--blue)"></i></div>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Av. Principal 1234, Col. Las Flores<br />Ciudad, CP 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-card reveal">
+                        <div class="contact-card-icon"
+                            style="background:linear-gradient(135deg,rgba(111,207,151,.15),rgba(39,174,96,.06))"><i
+                                data-lucide="phone" style="color:var(--green-dark)"></i></div>
+                        <div>
+                            <h4>Teléfonos</h4>
+                            <p><a href="tel:+15551234567">(555) 123-4567</a> — Atención general</p>
+                            <p><a href="tel:+15559876543">(555) 987-6543</a> — 🚨 Emergencias 24/7</p>
+                        </div>
+                    </div>
+                    <div class="contact-card reveal">
+                        <div class="contact-card-icon"
+                            style="background:linear-gradient(135deg,rgba(255,112,67,.12),rgba(255,112,67,.05))"><i
+                                data-lucide="mail" style="color:var(--orange)"></i></div>
+                        <div>
+                            <h4>Correo Electrónico</h4>
+                            <p><a href="mailto:hola@animalvet.com">hola@animalvet.com</a></p>
+                            <p><a href="mailto:emergencias@animalvet.com">emergencias@animalvet.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card reveal">
+                        <div class="contact-card-icon"
+                            style="background:linear-gradient(135deg,rgba(156,39,176,.1),rgba(156,39,176,.04))"><i
+                                data-lucide="clock" style="color:#9C27B0"></i></div>
+                        <div>
+                            <h4>Horario de Atención</h4>
+                            <table class="hours-table">
+                                <tr>
+                                    <td>Lunes – Viernes</td>
+                                    <td>8:00 – 20:00</td>
+                                </tr>
+                                <tr>
+                                    <td>Sábado</td>
+                                    <td>9:00 – 17:00</td>
+                                </tr>
+                                <tr>
+                                    <td>Domingo</td>
+                                    <td>10:00 – 14:00</td>
+                                </tr>
+                                <tr>
+                                    <td>Emergencias</td>
+                                    <td><strong style="color:#D32F2F">24 / 7</strong></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="map-placeholder reveal">
+                        <i data-lucide="map" style="color:var(--blue)"></i>
+                        <p>Av. Principal 1234, Col. Las Flores</p>
+                    </div>
+                </div>
+
+                <!-- Form column -->
+                <div class="contact-form-col reveal">
+                    <h3>Envíanos un mensaje</h3>
+                    <p>Responderemos a tu consulta en menos de 24 horas en días hábiles.</p>
+                    <form id="contactForm">
+                        <div class="form-grid">
+                            <div class="form-group"><label>Nombre completo</label><input type="text"
+                                    placeholder="Ej. María González" required /></div>
+                            <div class="form-group"><label>Teléfono</label><input type="tel"
+                                    placeholder="Ej. 555-123-4567" /></div>
+                            <div class="form-group full"><label>Correo electrónico</label><input type="email"
+                                    placeholder="tu@correo.com" required /></div>
+                            <div class="form-group full"><label>Asunto</label>
+                                <select required>
+                                    <option value="">Seleccionar asunto...</option>
+                                    <option>Información sobre servicios</option>
+                                    <option>Reservar una cita</option>
+                                    <option>Preguntas sobre mi mascota</option>
+                                    <option>Emergencia veterinaria</option>
+                                    <option>Planes preventivos</option>
+                                    <option>Otro</option>
+                                </select>
+                            </div>
+                            <div class="form-group full"><label>Nombre de tu mascota</label><input type="text"
+                                    placeholder="Ej. Max (Perro Golden, 3 años)" /></div>
+                            <div class="form-group full"><label>Mensaje</label><textarea
+                                    placeholder="Cuéntanos en qué podemos ayudarte..." rows="5" required></textarea>
+                            </div>
+                        </div>
+                        <div style="margin-top:20px">
+                            <button type="submit" class="btn btn-primary btn-full"><i data-lucide="send"></i> Enviar
+                                Mensaje</button>
+                        </div>
+                        <p style="font-size:12px;color:var(--gray-400);text-align:center;margin-top:12px">Al enviar este
+                            formulario aceptas nuestra <a href="#" style="color:var(--blue)">Política de Privacidad</a>.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section style="background:var(--gray-50)" class="faq-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag"><i data-lucide="help-circle"></i> FAQ</span>
+                <h2 class="section-title">Preguntas <span class="gradient-text">frecuentes</span></h2>
+                <p class="section-subtitle">Resolvemos las dudas más comunes de nuestros clientes.</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item reveal">
+                    <div class="faq-question">¿Cuál es el horario de atención de Animal Vet? <i data-lucide="plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Atendemos <strong>lunes a viernes de 8:00 a 20:00</strong>,
+                            <strong>sábados de 9:00 a 17:00</strong> y <strong>domingos de 10:00 a 14:00</strong>. Para
+                            <strong>emergencias</strong> estamos disponibles las <strong>24 horas del día, los 7 días de
+                                la semana</strong> al (555) 987-6543.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">¿Cómo puedo reservar una cita? <i data-lucide="plus"></i></div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Puedes reservar tu cita de tres formas: <strong>a través del botón
+                                "Reservar Cita"</strong> en nuestro sitio web, <strong>llamándonos</strong> al (555)
+                            123-4567, o <strong>enviándonos un mensaje</strong> al correo hola@animalvet.com. También
+                            atendemos en mostrador sin cita previa, aunque recomendamos reservar con anticipación.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">¿Atienden emergencias veterinarias? <i data-lucide="plus"></i></div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Sí. Contamos con <strong>servicio de emergencias veterinarias las
+                                24 horas del día, los 7 días de la semana</strong>. Si tu mascota tiene una urgencia
+                            llama inmediatamente al <strong>(555) 987-6543</strong>. Tenemos sala de emergencias
+                            equipada y médicos de guardia permanente.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">¿Qué vacunas necesita mi perro o gato? <i data-lucide="plus"></i></div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Para <strong>perros</strong>: Moquillo, Parvovirus, Hepatitis,
+                            Rabia, Leptospirosis (desde las 6–8 semanas, con refuerzos anuales). Para
+                            <strong>gatos</strong>: Triple felina (Panleucopenia, Rinotraqueítis, Calicivirus), Rabia y
+                            Leucemia felina. El esquema exacto depende de la edad y estilo de vida. Un veterinario te
+                            orientará en la primera consulta.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">¿Cuánto cuesta una consulta veterinaria? <i data-lucide="plus"></i></div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">La <strong>consulta general</strong> tiene un costo desde
+                            <strong>$300 MXN</strong>. Los precios varían según el servicio: vacunación desde $150,
+                            limpieza dental desde $800 y grooming desde $250. También ofrecemos <strong>Planes de Salud
+                                Preventivos</strong> con mensualidad fija que incluyen revisiones, vacunas y
+                            desparasitación con descuentos especiales.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">¿Atienden otras mascotas además de perros y gatos? <i
+                            data-lucide="plus"></i></div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">¡Sí! Atendemos <strong>perros, gatos, conejos, aves, hámsters,
+                                cobayas, tortugas, reptiles</strong> y más. Contamos con veterinarios especializados en
+                            animales exóticos y de compañía no convencionales. Llama para confirmar disponibilidad para
+                            tu tipo de mascota.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">¿Tienen planes de salud preventivos? <i data-lucide="plus"></i></div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Sí. Nuestros <strong>Planes de Salud Preventivos</strong>
+                            incluyen: revisiones periódicas, esquema completo de vacunación, desparasitaciones internas
+                            y externas, descuentos en servicios adicionales y recordatorios automáticos. Consulta en
+                            clínica por los planes disponibles y precios especiales.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">¿Cuentan con estacionamiento? <i data-lucide="plus"></i></div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Sí, contamos con <strong>estacionamiento gratuito</strong> para
+                            clientes en nuestra instalación de Av. Principal 1234. También hay estacionamiento en la vía
+                            pública disponible en las calles aledañas.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner">
+        <div class="cta-bg-shapes">
+            <div class="cta-shape cta-shape-1"></div>
+            <div class="cta-shape cta-shape-2"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content reveal">
+                <div class="cta-icon"><i data-lucide="calendar-heart"></i></div>
+                <h2>¿Necesitas atención veterinaria urgente?</h2>
+                <p>Estamos disponibles 24/7 para emergencias. No esperes si tu mascota lo necesita.</p>
+                <div class="cta-buttons"><a href="tel:+15559876543" class="btn btn-white btn-large"><i
+                            data-lucide="phone"></i> Emergencias: (555) 987-6543</a><a href="#"
+                        class="btn btn-outline-white btn-large" data-open-modal><i data-lucide="calendar"></i> Reservar
+                        Cita</a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-waves"><svg viewBox="0 0 1200 70" preserveAspectRatio="none">
+                <path d="M0,0 C200,70 400,0 600,35 C800,70 1000,0 1200,35 L1200,0 Z" fill="#f8fafd" />
+            </svg></div>
+        <div class="footer-container">
+            <div>
+                <div class="footer-logo"><span class="logo-icon">🐾</span><span>Animal<span
+                            class="logo-accent">Vet</span></span></div>
+                <p class="footer-tagline">Cuidando cada cola, cada bigote y cada corazón con amor y profesionalismo
+                    desde 2014.</p>
+                <div class="footer-socials"><a href="#" class="social-btn"><i data-lucide="facebook"></i></a><a href="#"
+                        class="social-btn"><i data-lucide="instagram"></i></a><a href="#" class="social-btn"><i
+                            data-lucide="twitter"></i></a><a href="#" class="social-btn"><i
+                            data-lucide="youtube"></i></a></div>
+            </div>
+            <div class="footer-links">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a href="servicios.html"><i data-lucide="chevron-right"></i> Consulta Veterinaria</a></li>
+                    <li><a href="servicios.html"><i data-lucide="chevron-right"></i> Vacunación</a></li>
+                    <li><a href="servicios.html"><i data-lucide="chevron-right"></i> Cirugía</a></li>
+                    <li><a href="servicios.html"><i data-lucide="chevron-right"></i> 🚨 Emergencias 24/7</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Clínica</h4>
+                <ul>
+                    <li><a href="nosotros.html"><i data-lucide="chevron-right"></i> Quiénes somos</a></li>
+                    <li><a href="comunidad.html"><i data-lucide="chevron-right"></i> Comunidad</a></li>
+                    <li><a href="testimonios.html"><i data-lucide="chevron-right"></i> Testimonios</a></li>
+                    <li><a href="contacto.html"><i data-lucide="chevron-right"></i> Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contacto</h4>
+                <div class="footer-contact-item"><i data-lucide="map-pin"></i>
+                    <p>Av. Principal 1234, Col. Las Flores</p>
+                </div>
+                <div class="footer-contact-item"><i data-lucide="phone"></i><a href="tel:+15551234567">(555)
+                        123-4567</a></div>
+                <div class="footer-contact-item"><i data-lucide="mail"></i><a
+                        href="mailto:hola@animalvet.com">hola@animalvet.com</a></div>
+                <div class="footer-contact-item"><i data-lucide="clock"></i>
+                    <div>
+                        <p><strong>Lun–Vie:</strong> 8:00–20:00 | <strong>Sáb:</strong> 9:00–17:00</p>
+                        <p style="color:#ef5350"><strong>Emergencias:</strong> 24/7</p>
+                    </div>
+                </div><a href="#" class="btn btn-primary btn-full" style="margin-top:16px" data-open-modal><i
+                        data-lucide="calendar"></i> Reservar Cita</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Animal Vet. Todos los derechos reservados. Hecho con 💙 para las mascotas del mundo.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL -->
+    <div class="modal-overlay" id="appointmentModal">
+        <div class="modal-box"><button class="modal-close" id="closeModal">×</button>
+            <div class="modal-header">
+                <div class="modal-header-icon"><i data-lucide="calendar"></i></div>
+                <h3>Reservar Cita</h3>
+                <p>Completa el formulario y te contactamos.</p>
+            </div>
+            <form class="appointment-form" id="appointmentForm">
+                <div class="form-row">
+                    <div class="form-group"><label>Tu nombre</label><input type="text" placeholder="Ej. María González"
+                            required /></div>
+                    <div class="form-group"><label>Teléfono</label><input type="tel" placeholder="Ej. 555-123-4567"
+                            required /></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>Mascota</label><input type="text" placeholder="Ej. Max" required />
+                    </div>
+                    <div class="form-group"><label>Tipo</label><select required>
+                            <option value="">Seleccionar...</option>
+                            <option>🐶 Perro</option>
+                            <option>🐱 Gato</option>
+                            <option>🐰 Conejo</option>
+                            <option>🦜 Ave</option>
+                        </select></div>
+                </div>
+                <div class="form-group"><label>Servicio</label><select required>
+                        <option value="">Seleccionar...</option>
+                        <option>Consulta veterinaria</option>
+                        <option>Vacunación</option>
+                        <option>Cirugía</option>
+                        <option>Odontología</option>
+                        <option>Grooming</option>
+                        <option>Emergencia</option>
+                    </select></div>
+                <div class="form-row">
+                    <div class="form-group"><label>Fecha</label><input type="date" id="appointmentDate" required />
+                    </div>
+                    <div class="form-group"><label>Hora</label><select required>
+                            <option value="">Hora...</option>
+                            <option>8:00 AM</option>
+                            <option>9:00 AM</option>
+                            <option>10:00 AM</option>
+                            <option>2:00 PM</option>
+                            <option>4:00 PM</option>
+                        </select></div>
+                </div><button type="submit" class="btn btn-primary btn-full"><i data-lucide="check"></i> Confirmar
+                    Cita</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- CHATBOT -->
+    <div class="chatbot-wrapper" id="chatbotWrapper">
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-avatar"><i data-lucide="bot"></i></div>
+                <div class="chatbot-title"><strong>VetBot</strong><span>Asistente · En línea</span></div><button
+                    class="chatbot-close-btn" id="chatbotClose">×</button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="chat-message bot-message">
+                    <div class="chat-bubble">¡Hola! 👋 Estoy aquí para responder tus preguntas o ayudarte a reservar una
+                        cita. 🐾</div>
+                </div>
+                <div class="chat-quick-replies"><button class="quick-reply-btn" data-reply="horario"><i
+                            data-lucide="clock"></i> Horarios</button><button class="quick-reply-btn"
+                        data-reply="cita"><i data-lucide="calendar"></i> Cita</button><button class="quick-reply-btn"
+                        data-reply="emergencia"><i data-lucide="alert-triangle"></i> Emergencias</button><button
+                        class="quick-reply-btn" data-reply="vacunas"><i data-lucide="syringe"></i>
+                        Vacunas</button><button class="quick-reply-btn" data-reply="precio"><i
+                            data-lucide="circle-dollar-sign"></i> Precios</button></div>
+            </div>
+            <div class="chatbot-input-area"><input type="text" id="chatbotInput"
+                    placeholder="Escribe tu pregunta..." /><button class="chatbot-send-btn" id="chatbotSend"><i
+                        data-lucide="send"></i></button></div>
+        </div><button class="chatbot-toggle" id="chatbotToggle" aria-label="Chatbot"><i
+                data-lucide="message-circle"></i><span class="chatbot-badge" id="chatbotBadge">1</span></button>
+    </div>
+    <button class="scroll-top-btn" id="scrollTopBtn"><i data-lucide="arrow-up"></i></button>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

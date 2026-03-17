@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <meta name="description"
+    content="Animal Vet – Clínica veterinaria de confianza. Cuidamos la salud de tu mascota con amor, tecnología y veterinarios certificados." />
+  <title>Animal Vet – Inicio</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="floating-paws" id="floatingPaws"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">🐾</span><span class="logo-text">Animal<span
+            class="logo-accent">Vet</span></span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+        <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+        <li><a href="comunidad.html" class="nav-link">Comunidad</a></li>
+        <li><a href="testimonios.html" class="nav-link">Testimonios</a></li>
+        <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+        <li><a href="#" class="btn btn-nav" data-open-modal><i data-lucide="calendar"></i> Reservar Cita</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge"><i data-lucide="shield-check"></i> Veterinaria de confianza desde 2014</div>
+        <h1 class="hero-title">Tu mascota es<br /><span class="gradient-text">parte de tu familia</span></h1>
+        <p class="hero-subtitle">En <strong>Animal Vet</strong> cuidamos su salud con amor, tecnología y veterinarios
+          especializados. Porque merecen lo mejor.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary btn-large pulse-btn" data-open-modal><i data-lucide="calendar"></i>
+            Reservar Cita</a>
+          <a href="#" class="btn btn-secondary btn-large" id="openChatHero"><i data-lucide="message-circle"></i> Hablar
+            con un Veterinario</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-icon-wrap"><i data-lucide="paw-print"></i></div>
+            <div class="stat-number" data-target="15">0</div>
+            <div class="stat-label">K Mascotas atendidas</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon-wrap"><i data-lucide="stethoscope"></i></div>
+            <div class="stat-number" data-target="25">0</div>
+            <div class="stat-label">Veterinarios especializados</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon-wrap"><i data-lucide="star"></i></div>
+            <div class="stat-number" data-target="200">0</div>
+            <div class="stat-label">Reseñas positivas</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon-wrap"><i data-lucide="award"></i></div>
+            <div class="stat-number" data-target="10">0</div>
+            <div class="stat-label">Años de experiencia</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-image-blob"><img src="images/hero_vet.png" alt="Veterinaria con mascota" class="hero-img" />
+        </div>
+        <div class="hero-badge-float badge-float-1"><i data-lucide="check-circle"></i> +15K mascotas felices</div>
+        <div class="hero-badge-float badge-float-2"><i data-lucide="shield-check"></i> Veterinarios certificados</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES PREVIEW -->
+  <section style="background:var(--gray-50)">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i data-lucide="grid-3x3"></i> Nuestros Servicios</span>
+        <h2 class="section-title">Atención <span class="gradient-text">veterinaria completa</span></h2>
+        <p class="section-subtitle">Desde consultas de rutina hasta emergencias. Todo bajo un mismo techo con el más
+          alto estándar médico.</p>
+      </div>
+      <div class="services-preview-grid">
+        <div class="service-preview-card reveal">
+          <div class="svc-icon-wrap"
+            style="background:linear-gradient(135deg,rgba(30,136,229,.12),rgba(30,136,229,.06))"><i
+              data-lucide="stethoscope" style="color:#1E88E5"></i></div>
+          <h3>Consulta General</h3>
+          <p>Evaluación completa del estado de salud con diagnóstico y plan de tratamiento personalizado.</p>
+          <a href="servicios.html" class="btn-svc-link">Ver servicio <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="service-preview-card reveal">
+          <div class="svc-icon-wrap"
+            style="background:linear-gradient(135deg,rgba(111,207,151,.15),rgba(39,174,96,.06))"><i
+              data-lucide="syringe" style="color:#27AE60"></i></div>
+          <h3>Vacunación</h3>
+          <p>Esquemas de vacunación personalizados para proteger a tu mascota de enfermedades infecciosas.</p>
+          <a href="servicios.html" class="btn-svc-link">Ver servicio <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="service-preview-card reveal">
+          <div class="svc-icon-wrap"
+            style="background:linear-gradient(135deg,rgba(255,112,67,.12),rgba(255,112,67,.05))"><i
+              data-lucide="scissors" style="color:#FF7043"></i></div>
+          <h3>Grooming & Estética</h3>
+          <p>Baño, corte de pelo y cuidados de belleza para que tu mascota siempre luzca increíble.</p>
+          <a href="servicios.html" class="btn-svc-link">Ver servicio <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="service-preview-card reveal">
+          <div class="svc-icon-wrap" style="background:linear-gradient(135deg,rgba(233,30,99,.12),rgba(233,30,99,.05))">
+            <i data-lucide="heart-pulse" style="color:#E91E63"></i></div>
+          <h3>Emergencias 24/7</h3>
+          <p>Atención de urgencias veterinarias las 24 horas del día, los 7 días de la semana.</p>
+          <a href="servicios.html" class="btn-svc-link">Ver servicio <i data-lucide="arrow-right"></i></a>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:36px" class="reveal">
+        <a href="servicios.html" class="btn btn-outline"><i data-lucide="plus-circle"></i> Ver todos los servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT TEASER -->
+  <section style="background:var(--white)">
+    <div class="container">
+      <div class="about-teaser">
+        <div class="about-teaser-img reveal">
+          <img src="images/vet_doctor_1.png" alt="Equipo Animal Vet" />
+        </div>
+        <div class="about-teaser-text reveal">
+          <span class="section-tag"><i data-lucide="users"></i> Quiénes somos</span>
+          <h2>Más de <span class="gradient-text">10 años</span> cuidando lo que más quieres</h2>
+          <p>Animal Vet nació con un propósito: brindar atención veterinaria de primer nivel accesible para todas las
+            familias. Hoy somos la clínica de confianza de miles de dueños de mascotas.</p>
+          <div class="about-values">
+            <div class="about-value-item"><i data-lucide="check-circle"></i> 25 veterinarios certificados y
+              especializados</div>
+            <div class="about-value-item"><i data-lucide="check-circle"></i> Tecnología de diagnóstico de última
+              generación</div>
+            <div class="about-value-item"><i data-lucide="check-circle"></i> Atención de emergencias disponible las 24
+              horas</div>
+            <div class="about-value-item"><i data-lucide="check-circle"></i> Seguimiento médico y recordatorios
+              digitales</div>
+          </div>
+          <a href="nosotros.html" class="btn btn-primary"><i data-lucide="arrow-right"></i> Conocer más sobre
+            nosotros</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-bg-shapes">
+      <div class="cta-shape cta-shape-1"></div>
+      <div class="cta-shape cta-shape-2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content reveal">
+        <div class="cta-icon"><i data-lucide="calendar-heart"></i></div>
+        <h2>¿Listo para darle lo mejor a tu mascota?</h2>
+        <p>Agenda una cita hoy y recibe una evaluación inicial. ¡Tu mascota merece sentirse increíble!</p>
+        <div class="cta-buttons">
+          <a href="#" class="btn btn-white btn-large" data-open-modal><i data-lucide="calendar"></i> Reservar Cita
+            Ahora</a>
+          <a href="contacto.html" class="btn btn-outline-white btn-large"><i data-lucide="phone"></i> Contáctanos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-waves"><svg viewBox="0 0 1200 70" preserveAspectRatio="none">
+        <path d="M0,0 C200,70 400,0 600,35 C800,70 1000,0 1200,35 L1200,0 Z" fill="#f8fafd" />
+      </svg></div>
+    <div class="footer-container">
+      <div>
+        <div class="footer-logo"><span class="logo-icon">🐾</span><span>Animal<span
+              class="logo-accent">Vet</span></span></div>
+        <p class="footer-tagline">Cuidando cada cola, cada bigote y cada corazón con amor y profesionalismo desde 2014.
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="servicios.html"><i data-lucide="chevron-right"></i> Consulta Veterinaria</a></li>
+          <li><a href="servicios.html"><i data-lucide="chevron-right"></i> Vacunación</a></li>
+          <li><a href="servicios.html"><i data-lucide="chevron-right"></i> Cirugía</a></li>
+          <li><a href="servicios.html"><i data-lucide="chevron-right"></i> Grooming</a></li>
+          <li><a href="servicios.html"><i data-lucide="chevron-right"></i> 🚨 Emergencias 24/7</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Clínica</h4>
+        <ul>
+          <li><a href="nosotros.html"><i data-lucide="chevron-right"></i> Quiénes somos</a></li>
+          <li><a href="comunidad.html"><i data-lucide="chevron-right"></i> Blog & Comunidad</a></li>
+          <li><a href="testimonios.html"><i data-lucide="chevron-right"></i> Testimonios</a></li>
+          <li><a href="contacto.html"><i data-lucide="chevron-right"></i> Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <div class="footer-contact-item"><i data-lucide="map-pin"></i>
+          <p>Av. Principal 1234, Col. Las Flores</p>
+        </div>
+        <div class="footer-contact-item"><i data-lucide="phone"></i><a href="tel:+15551234567">(555) 123-4567</a></div>
+        <div class="footer-contact-item"><i data-lucide="mail"></i><a
+            href="mailto:hola@animalvet.com">hola@animalvet.com</a></div>
+        <div class="footer-contact-item"><i data-lucide="clock"></i>
+          <div>
+            <p><strong>Lun–Vie:</strong> 8:00–20:00</p>
+            <p><strong>Sáb:</strong> 9:00–17:00 | <strong>Dom:</strong> 10:00–14:00</p>
+          </div>
+        </div>
+        <a href="#" class="btn btn-primary btn-full" style="margin-top:16px" data-open-modal><i
+            data-lucide="calendar"></i> Reservar Cita Rápida</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Animal Vet. Todos los derechos reservados. Hecho con 💙 para las mascotas del mundo.</p>
+    </div>
+  </footer>
+
+  <!-- APPOINTMENT MODAL -->
+  <div class="modal-overlay" id="appointmentModal">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal">×</button>
+      <div class="modal-header">
+        <div class="modal-header-icon"><i data-lucide="calendar"></i></div>
+        <h3>Reservar Cita</h3>
+        <p>Completa el formulario y te contactamos.</p>
+      </div>
+      <form class="appointment-form" id="appointmentForm">
+        <div class="form-row">
+          <div class="form-group"><label>Tu nombre</label><input type="text" placeholder="Ej. María González"
+              required /></div>
+          <div class="form-group"><label>Teléfono</label><input type="tel" placeholder="Ej. 555-123-4567" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Nombre de tu mascota</label><input type="text" placeholder="Ej. Max"
+              required /></div>
+          <div class="form-group"><label>Tipo de mascota</label><select required>
+              <option value="">Seleccionar...</option>
+              <option>🐶 Perro</option>
+              <option>🐱 Gato</option>
+              <option>🐰 Conejo</option>
+              <option>🦜 Ave</option>
+              <option>🐾 Otro</option>
+            </select></div>
+        </div>
+        <div class="form-group"><label>Servicio requerido</label><select required>
+            <option value="">Seleccionar...</option>
+            <option>Consulta veterinaria</option>
+            <option>Vacunación</option>
+            <option>Cirugía</option>
+            <option>Odontología</option>
+            <option>Dermatología</option>
+            <option>Grooming</option>
+            <option>Emergencia</option>
+          </select></div>
+        <div class="form-row">
+          <div class="form-group"><label>Fecha preferida</label><input type="date" id="appointmentDate" required />
+          </div>
+          <div class="form-group"><label>Hora preferida</label><select required>
+              <option value="">Hora...</option>
+              <option>8:00 AM</option>
+              <option>9:00 AM</option>
+              <option>10:00 AM</option>
+              <option>11:00 AM</option>
+              <option>2:00 PM</option>
+              <option>3:00 PM</option>
+              <option>4:00 PM</option>
+              <option>5:00 PM</option>
+            </select></div>
+        </div>
+        <div class="form-group"><label>Motivo (opcional)</label><textarea
+            placeholder="Describe el motivo de tu visita..." rows="3"></textarea></div>
+        <button type="submit" class="btn btn-primary btn-full"><i data-lucide="check"></i> Confirmar Cita</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- CHATBOT -->
+  <div class="chatbot-wrapper" id="chatbotWrapper">
+    <div class="chatbot-window" id="chatbotWindow">
+      <div class="chatbot-header">
+        <div class="chatbot-avatar"><i data-lucide="bot"></i></div>
+        <div class="chatbot-title"><strong>VetBot</strong><span>Asistente de Animal Vet · En línea</span></div>
+        <button class="chatbot-close-btn" id="chatbotClose">×</button>
+      </div>
+      <div class="chatbot-messages" id="chatbotMessages">
+        <div class="chat-message bot-message">
+          <div class="chat-bubble">¡Hola! 👋 Soy <strong>VetBot</strong>. Estoy aquí para ayudarte. ¿En qué puedo
+            asistirte hoy? 🐾</div>
+        </div>
+        <div class="chat-quick-replies">
+          <button class="quick-reply-btn" data-reply="horario"><i data-lucide="clock"></i> Horarios</button>
+          <button class="quick-reply-btn" data-reply="cita"><i data-lucide="calendar"></i> Cita</button>
+          <button class="quick-reply-btn" data-reply="emergencia"><i data-lucide="alert-triangle"></i>
+            Emergencias</button>
+          <button class="quick-reply-btn" data-reply="vacunas"><i data-lucide="syringe"></i> Vacunas</button>
+          <button class="quick-reply-btn" data-reply="precio"><i data-lucide="circle-dollar-sign"></i> Precios</button>
+        </div>
+      </div>
+      <div class="chatbot-input-area">
+        <input type="text" id="chatbotInput" placeholder="Escribe tu pregunta..." />
+        <button class="chatbot-send-btn" id="chatbotSend"><i data-lucide="send"></i></button>
+      </div>
+    </div>
+    <button class="chatbot-toggle" id="chatbotToggle" aria-label="Abrir chatbot">
+      <i data-lucide="message-circle"></i>
+      <span class="chatbot-badge" id="chatbotBadge">1</span>
+    </button>
+  </div>
+  <button class="scroll-top-btn" id="scrollTopBtn"><i data-lucide="arrow-up"></i></button>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>

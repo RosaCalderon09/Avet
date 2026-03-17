@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="description"
+        content="Testimonios de clientes satisfechos de Animal Vet. Más de 200 reseñas positivas de dueños de mascotas que confían en nosotros." />
+    <title>Animal Vet – Testimonios</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="floating-paws" id="floatingPaws"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><span class="logo-icon">🐾</span><span class="logo-text">Animal<span
+                        class="logo-accent">Vet</span></span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+                <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+                <li><a href="comunidad.html" class="nav-link">Comunidad</a></li>
+                <li><a href="testimonios.html" class="nav-link">Testimonios</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                <li><a href="#" class="btn btn-nav" data-open-modal><i data-lucide="calendar"></i> Reservar Cita</a>
+                </li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+        <div class="page-hero-bg">
+            <div class="page-hero-shape page-hero-shape-1"></div>
+            <div class="page-hero-shape page-hero-shape-2"></div>
+        </div>
+        <div class="container page-hero-content">
+            <div class="page-hero-icon"><i data-lucide="star"></i></div>
+            <h1>Lo que dicen nuestros <span class="gradient-text">clientes</span></h1>
+            <p>Más de 200 familias comparten su experiencia con Animal Vet. Sus historias son nuestra mayor motivación
+                cada día.</p>
+            <div class="page-breadcrumb"><a href="index.html">Inicio</a><i
+                    data-lucide="chevron-right"></i><span>Testimonios</span></div>
+        </div>
+    </div>
+
+    <!-- STATS -->
+    <section style="background:var(--white)">
+        <div class="container">
+            <div class="testi-stats">
+                <div class="testi-stat reveal"><i data-lucide="star"></i>
+                    <div class="testi-stat-num">4.9</div>
+                    <div class="testi-stat-label">Calificación promedio</div>
+                </div>
+                <div class="testi-stat reveal"><i data-lucide="message-square"></i>
+                    <div class="testi-stat-num">200+</div>
+                    <div class="testi-stat-label">Reseñas verificadas</div>
+                </div>
+                <div class="testi-stat reveal"><i data-lucide="heart"></i>
+                    <div class="testi-stat-num">98%</div>
+                    <div class="testi-stat-label">Clientes satisfechos</div>
+                </div>
+                <div class="testi-stat reveal"><i data-lucide="repeat"></i>
+                    <div class="testi-stat-num">85%</div>
+                    <div class="testi-stat-label">Clientes recurrentes</div>
+                </div>
+            </div>
+
+            <div class="section-header reveal" style="margin-top:48px">
+                <span class="section-tag"><i data-lucide="quote"></i> Experiencias reales</span>
+                <h2 class="section-title">Historias que nos <span class="gradient-text">llenan el corazón</span></h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <div class="testi-avatar" style="background:linear-gradient(135deg,#E3F2FD,#BBDEFB)">🐶</div>
+                        <div class="testi-author"><strong>María González</strong><span>Mamá de Max (Golden
+                                Retriever)</span></div>
+                        <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <p class="testimonial-text">"Animal Vet salvó a mi perro Max después de un accidente grave. La
+                        atención fue increíble desde el primer momento. Los veterinarios son un equipo excepcional. ¡No
+                        llevo a mis mascotas a ningún otro lugar!"</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <div class="testi-avatar" style="background:linear-gradient(135deg,#FFF8E1,#FFE082)">🐱</div>
+                        <div class="testi-author"><strong>Carlos Ramírez</strong><span>Papá de Luna (Gata
+                                Siamesa)</span></div>
+                        <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <p class="testimonial-text">"La Dra. Laura diagnosticó la alergia de mi gata Luna cuando otros
+                        veterinarios no podían. El seguimiento post-consulta y los recordatorios hacen que uno se sienta
+                        realmente acompañado."</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <div class="testi-avatar" style="background:linear-gradient(135deg,#E8F5E9,#C8E6C9)">🐰</div>
+                        <div class="testi-author"><strong>Ana Torres</strong><span>Mamá de Copito (Conejo)</span></div>
+                        <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <p class="testimonial-text">"Son los únicos que atienden conejos con verdadera especialización. El
+                        Dr. Mendoza operó a Copito y la recuperación fue perfecta. El personal es amable y el lugar es
+                        moderno. ¡100% recomendado!"</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <div class="testi-avatar" style="background:linear-gradient(135deg,#F3E5F5,#E1BEE7)">🐶</div>
+                        <div class="testi-author"><strong>Roberto Fuentes</strong><span>Papá de Rocky (Bulldog
+                                Francés)</span></div>
+                        <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <p class="testimonial-text">"Rocky llegó en emergencia y gracias al equipo de Animal Vet lo
+                        salvaron. La atención de madrugada fue rápida y eficiente. Me mantuvieron informado durante todo
+                        el proceso. ¡Los mejores sin duda!"</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <div class="testi-avatar" style="background:linear-gradient(135deg,#FBE9E7,#FFCCBC)">🐱</div>
+                        <div class="testi-author"><strong>Sofía Hernández</strong><span>Mamá de Michi (Gato
+                                Persa)</span></div>
+                        <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <p class="testimonial-text">"Los planes de salud preventivos son una maravilla. Pago una mensualidad
+                        y Michi tiene todas sus vacunas, revisiones y desparasitaciones incluidas. ¡Una inversión que
+                        vale muchísimo la pena!"</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <div class="testi-avatar" style="background:linear-gradient(135deg,#EDE7F6,#D1C4E9)">🐾</div>
+                        <div class="testi-author"><strong>Jorge Morales</strong><span>Papá de Toby (Labrador)</span>
+                        </div>
+                        <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <p class="testimonial-text">"Llevo a Toby desde que era cachorro. La atención siempre ha sido
+                        excepcional. Lo que más valoro es que los veterinarios toman su tiempo para explicarte todo sin
+                        prisas. Clínica de primera."</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <div class="testi-avatar" style="background:linear-gradient(135deg,#E0F2F1,#B2DFDB)">🦜</div>
+                        <div class="testi-author"><strong>Valentina Cruz</strong><span>Mamá de Paco (Loro)</span></div>
+                        <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <p class="testimonial-text">"No cualquier veterinaria atiende loros. En Animal Vet trataron a Paco
+                        con mucho conocimiento y cuidado. Nunca me sentí juzgada por tener una mascota poco común. ¡Los
+                        recomiendo ampliamente!"</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <div class="testi-avatar" style="background:linear-gradient(135deg,#FCE4EC,#F8BBD0)">🐶</div>
+                        <div class="testi-author"><strong>Diego Reyes</strong><span>Papá de Coco (Chihuahua)</span>
+                        </div>
+                        <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <p class="testimonial-text">"Coco tuvo una cirugía de articulación muy delicada y el Dr. Aguirre la
+                        manejó de manera impecable. La recuperación fue rápida y el seguimiento post-operatorio fue
+                        constante. Eternamente agradecido."</p>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-header">
+                        <div class="testi-avatar" style="background:linear-gradient(135deg,#FFFDE7,#FFF9C4)">🐱</div>
+                        <div class="testi-author"><strong>Patricia Vargas</strong><span>Mamá de Nala (Gata
+                                Angora)</span></div>
+                        <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <p class="testimonial-text">"Desde la limpieza dental hasta el grooming, todo en Animal Vet está a
+                        un nivel altísimo. El equipo es muy profesional pero también muy cariñoso con los animales. Nala
+                        siempre sale feliz y preciosa."</p>
+                </div>
+            </div>
+
+            <!-- Write Review -->
+            <div class="write-review reveal">
+                <h3>¿Visitaste Animal Vet recientemente?</h3>
+                <p>Tu opinión es muy importante para nosotros y ayuda a otras familias a tomar la mejor decisión para
+                    sus mascotas.</p>
+                <a href="contacto.html" class="btn btn-primary btn-large"><i data-lucide="star"></i> Escribir una
+                    reseña</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner">
+        <div class="cta-bg-shapes">
+            <div class="cta-shape cta-shape-1"></div>
+            <div class="cta-shape cta-shape-2"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content reveal">
+                <div class="cta-icon"><i data-lucide="calendar-heart"></i></div>
+                <h2>Únete a las familias que ya confían en nosotros</h2>
+                <p>Más de 15,000 mascotas atendidas. La tuya puede ser la próxima en recibir el mejor cuidado.</p>
+                <div class="cta-buttons"><a href="#" class="btn btn-white btn-large" data-open-modal><i
+                            data-lucide="calendar"></i> Reservar Cita</a><a href="contacto.html"
+                        class="btn btn-outline-white btn-large"><i data-lucide="phone"></i> Contáctanos</a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-waves"><svg viewBox="0 0 1200 70" preserveAspectRatio="none">
+                <path d="M0,0 C200,70 400,0 600,35 C800,70 1000,0 1200,35 L1200,0 Z" fill="#f8fafd" />
+            </svg></div>
+        <div class="footer-container">
+            <div>
+                <div class="footer-logo"><span class="logo-icon">🐾</span><span>Animal<span
+                            class="logo-accent">Vet</span></span></div>
+                <p class="footer-tagline">Cuidando cada cola, cada bigote y cada corazón con amor y profesionalismo
+                    desde 2014.</p>
+                <div class="footer-socials"><a href="#" class="social-btn"><i data-lucide="facebook"></i></a><a href="#"
+                        class="social-btn"><i data-lucide="instagram"></i></a><a href="#" class="social-btn"><i
+                            data-lucide="twitter"></i></a><a href="#" class="social-btn"><i
+                            data-lucide="youtube"></i></a></div>
+            </div>
+            <div class="footer-links">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a href="servicios.html"><i data-lucide="chevron-right"></i> Consulta Veterinaria</a></li>
+                    <li><a href="servicios.html"><i data-lucide="chevron-right"></i> Vacunación</a></li>
+                    <li><a href="servicios.html"><i data-lucide="chevron-right"></i> 🚨 Emergencias 24/7</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Clínica</h4>
+                <ul>
+                    <li><a href="nosotros.html"><i data-lucide="chevron-right"></i> Quiénes somos</a></li>
+                    <li><a href="comunidad.html"><i data-lucide="chevron-right"></i> Comunidad</a></li>
+                    <li><a href="contacto.html"><i data-lucide="chevron-right"></i> Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contacto</h4>
+                <div class="footer-contact-item"><i data-lucide="map-pin"></i>
+                    <p>Av. Principal 1234, Col. Las Flores</p>
+                </div>
+                <div class="footer-contact-item"><i data-lucide="phone"></i><a href="tel:+15551234567">(555)
+                        123-4567</a></div>
+                <div class="footer-contact-item"><i data-lucide="mail"></i><a
+                        href="mailto:hola@animalvet.com">hola@animalvet.com</a></div><a href="#"
+                    class="btn btn-primary btn-full" style="margin-top:16px" data-open-modal><i
+                        data-lucide="calendar"></i> Reservar Cita</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Animal Vet. Todos los derechos reservados. Hecho con 💙 para las mascotas del mundo.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL -->
+    <div class="modal-overlay" id="appointmentModal">
+        <div class="modal-box"><button class="modal-close" id="closeModal">×</button>
+            <div class="modal-header">
+                <div class="modal-header-icon"><i data-lucide="calendar"></i></div>
+                <h3>Reservar Cita</h3>
+                <p>Completa el formulario y te contactamos.</p>
+            </div>
+            <form class="appointment-form" id="appointmentForm">
+                <div class="form-row">
+                    <div class="form-group"><label>Tu nombre</label><input type="text" placeholder="Ej. María González"
+                            required /></div>
+                    <div class="form-group"><label>Teléfono</label><input type="tel" placeholder="Ej. 555-123-4567"
+                            required /></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>Mascota</label><input type="text" placeholder="Ej. Max" required />
+                    </div>
+                    <div class="form-group"><label>Tipo</label><select required>
+                            <option value="">Seleccionar...</option>
+                            <option>🐶 Perro</option>
+                            <option>🐱 Gato</option>
+                            <option>🐰 Conejo</option>
+                        </select></div>
+                </div>
+                <div class="form-group"><label>Servicio</label><select required>
+                        <option value="">Seleccionar...</option>
+                        <option>Consulta veterinaria</option>
+                        <option>Vacunación</option>
+                        <option>Grooming</option>
+                        <option>Emergencia</option>
+                    </select></div>
+                <div class="form-row">
+                    <div class="form-group"><label>Fecha</label><input type="date" id="appointmentDate" required />
+                    </div>
+                    <div class="form-group"><label>Hora</label><select required>
+                            <option value="">Hora...</option>
+                            <option>8:00 AM</option>
+                            <option>10:00 AM</option>
+                            <option>2:00 PM</option>
+                            <option>4:00 PM</option>
+                        </select></div>
+                </div><button type="submit" class="btn btn-primary btn-full"><i data-lucide="check"></i> Confirmar
+                    Cita</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- CHATBOT -->
+    <div class="chatbot-wrapper" id="chatbotWrapper">
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-avatar"><i data-lucide="bot"></i></div>
+                <div class="chatbot-title"><strong>VetBot</strong><span>En línea</span></div><button
+                    class="chatbot-close-btn" id="chatbotClose">×</button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="chat-message bot-message">
+                    <div class="chat-bubble">¡Hola! 👋 ¿Quieres compartir tu experiencia o agendar una cita? 🐾</div>
+                </div>
+                <div class="chat-quick-replies"><button class="quick-reply-btn" data-reply="cita"><i
+                            data-lucide="calendar"></i> Cita</button><button class="quick-reply-btn"
+                        data-reply="horario"><i data-lucide="clock"></i> Horarios</button><button
+                        class="quick-reply-btn" data-reply="precio"><i data-lucide="circle-dollar-sign"></i>
+                        Precios</button></div>
+            </div>
+            <div class="chatbot-input-area"><input type="text" id="chatbotInput"
+                    placeholder="Escribe tu pregunta..." /><button class="chatbot-send-btn" id="chatbotSend"><i
+                        data-lucide="send"></i></button></div>
+        </div><button class="chatbot-toggle" id="chatbotToggle" aria-label="Chatbot"><i
+                data-lucide="message-circle"></i><span class="chatbot-badge" id="chatbotBadge">1</span></button>
+    </div>
+    <button class="scroll-top-btn" id="scrollTopBtn"><i data-lucide="arrow-up"></i></button>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
